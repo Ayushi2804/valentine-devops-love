@@ -1,0 +1,74 @@
+body {
+  background: linear-gradient(to right, #1f1c2c, #928dab);
+  font-family: 'Courier New', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #00ff9c;
+  overflow: hidden;
+}
+
+.card {
+  background: #0d0d0d;
+  padding: 30px;
+  border-radius: 12px;
+  width: 450px;
+  box-shadow: 0 0 20px rgba(0,255,156,0.3);
+  z-index: 10;
+  cursor: pointer;
+}
+
+h1 {
+  text-align: center;
+  color: #ff6b81;
+}
+
+.log p {
+  margin: 8px 0;
+}
+
+.footer {
+  margin-top: 20px;
+  color: white;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Easter Egg */
+#easter-egg {
+  display: none;
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px dashed #ff6b81;
+  border-radius: 10px;
+  color: #ffb6c1;
+  background: rgba(255, 107, 129, 0.1);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Floating Hearts */
+.heart {
+  position: absolute;
+  bottom: -20px;
+  font-size: 20px;
+  animation: floatUp linear forwards;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
